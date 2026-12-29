@@ -32,3 +32,6 @@ infra/cdk-outputs.json
 # Vite+ generated git-hook dispatcher and shims (project-owned hook scripts
 # such as .vite-hooks/pre-commit ARE tracked; only the generated `_` dir is not)
 .vite-hooks/_/
+
+# playwright-cli tool artifacts
+.playwright-cli/
